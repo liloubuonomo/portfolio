@@ -1,0 +1,23 @@
+{
+  "logo": "hero.png",
+  "nom": "Lilou Buonomo",
+  "metier": "Designer d'espace",
+  "accroche": "Architecture intérieure et scénographie sur la Côte d'Azur.",
+  "a_propos": "Diplômé en design d'espace, je travaille sur des projets d'architecture intérieure et de scénographie, du concept aux plans d'exécution.",
+  "email": "liloubuonomo974@gmail.com",
+  "telephone": "06 93 13 59 63",
+  "ville": "Nice",
+  "instagram": "https://instagram.com/lilouarchitecture",
+  "linkedin": "https://www.linkedin.com/in/lilou-buonomo-design/",
+  "logiciels": [
+    "SketchUp",
+    "D5 Render",
+    "AutoCAD",
+    "Photoshop"
+  ],
+  "projets": [
+    "maison-dorée",
+    "maison-g",
+    "villa-marguerite"
+  ]
+}

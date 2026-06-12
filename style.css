@@ -1,0 +1,106 @@
+/*
+  RÉGLAGES VISUELS
+  Modifier uniquement les variables ci-dessous pour changer l'apparence du site.
+*/
+:root {
+  --police-texte: Arial, sans-serif;
+  --police-titres: Georgia, serif;
+  --couleur-texte: #242424;
+  --couleur-secondaire: #6c6c6c;
+  --couleur-fond: #f5f2ed;
+  --couleur-cartes: #ffffff;
+  --couleur-contours: #242424;
+  --arrondi: 0.25rem;
+  --epaisseur-contours: 1px;
+  --espacement: 2rem;
+  --taille-titre: 3rem;
+  --taille-texte: 1rem;
+  --ratio-images: 4 / 3;
+  --largeur-logo: 48rem;
+  --hauteur-accueil: 75vh;
+}
+
+/* Base */
+body {
+  background: var(--couleur-fond);
+  color: var(--couleur-texte);
+  font-family: var(--police-texte);
+  font-size: var(--taille-texte);
+}
+
+/* Titres */
+h1,
+h2,
+h3 {
+  font-family: var(--police-titres);
+}
+
+h1 {
+  font-size: var(--taille-titre);
+}
+
+/* Liens */
+a {
+  color: var(--couleur-texte);
+}
+
+/* Contenu principal */
+main {
+  padding-block: var(--espacement);
+}
+
+/* Logo d'accueil */
+.accueil-logo {
+  min-height: var(--hauteur-accueil);
+}
+
+.accueil-logo img {
+  max-width: var(--largeur-logo);
+  width: 100%;
+}
+
+/* Blocs */
+.bloc {
+  margin-bottom: var(--espacement);
+}
+
+/* Cartes et images */
+.carte,
+.image-projet {
+  background: var(--couleur-cartes);
+  border: var(--epaisseur-contours) solid var(--couleur-contours);
+  border-radius: var(--arrondi);
+}
+
+.carte {
+  overflow: hidden;
+}
+
+.carte img,
+.carte-placeholder {
+  aspect-ratio: var(--ratio-images);
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Images des projets */
+.image-projet {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+.image-principale {
+  max-height: none;
+}
+
+/* Textes secondaires */
+.secondaire {
+  color: var(--couleur-secondaire);
+}
+
+/* Description des projets */
+.description-projet,
+.details-projet {
+  white-space: pre-line;
+}

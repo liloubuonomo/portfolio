@@ -1,0 +1,15 @@
+{
+  "titre": "Maison G",
+  "discipline": "Architecture",
+  "annee": 2025,
+  "lieu": "Nice",
+  "surface": "150m²",
+  "description": "Construction neuve. Organisée autour d'un patio central végétalisé, une architecture contemporaine provencal où lumière et connexion avec l'ectérieur façonnent l'expérience des espaces de vie. Le patio devient le coeur du projet, créant un dialogue permanent entre architecture et paysage.",
+  "images": [
+    "hero.png",
+    "vue-patio.png",
+    "vue-séjour.png",
+    "vue-salon.png",
+    "vue-cuisine.png"
+  ]
+}

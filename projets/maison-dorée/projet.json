@@ -1,0 +1,15 @@
+{
+  "titre": "Maison Dorée",
+  "discipline": "Architecture intérieure",
+  "annee": 2025,
+  "lieu": "Villefranche-sur-Mer",
+  "surface": "85 m²",
+  "description": "Aménagement d'une maison en bord de mer, baignée de lumière, où matières naturelles et volumes ouverts dessinent une atmosphère douce et chalereuse.",
+  "images": [
+    "hero.png",
+    "vue-salle-a-manger.png",
+    "vue-salon.png",
+    "vue-chambre.png",
+    "vue-salle-de-bain.png"
+  ]
+}
