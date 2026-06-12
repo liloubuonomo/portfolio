@@ -1,0 +1,15 @@
+{
+  "titre": "Villa Marguerite",
+  "discipline": "Architecture",
+  "annee": 2025,
+  "lieu": "Antibes",
+  "surface": "1500 m²",
+  "description": "Villa Marguerite est un projet de rénovation et de valorisation d'une villa Belle Époque. L'intervention vise à préserver le caractère architectural et le patrimoine existant tout en adaptant les espaces aux usages contemporains. Le projet met en dialogue l'élégance historique de la villa avec une écriture plus actuelle, afin d'offrir un cadre de vie raffiné, lumineux et fonctionnel, dans le respect de l'identité du lieu.",
+  "images": [
+    "hero.png",
+    "vue-piscine.png",
+    "vue-salon.png",
+    "vue-salle-a-manger.png",
+    "vue-cuisine.png"
+  ]
+}
